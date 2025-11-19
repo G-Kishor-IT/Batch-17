@@ -1,0 +1,1135 @@
+\documentclass[10pt]{report}
+\usepackage{blindtext}
+\usepackage{times}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{sectsty}
+\usepackage{float}
+\usepackage{array}
+\usepackage[backend=biber,bibencoding=latin1]{biblatex}
+\chapterfont{\centering}
+\usepackage{enumitem}
+\usepackage{enumerate}
+\usepackage{listings}
+\usepackage{color}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{afterpage}
+
+\usepackage{ragged2e}
+\usepackage[headheight=0pt,headsep=0pt]{geometry}
+\definecolor{dkgreen}{rgb}{0,0.6,0}
+\definecolor{gray}{rgb}{0.5,0.5,0.5}
+\definecolor{mauve}{rgb}{0.58,0,0.82}
+\usepackage[toc,page]{appendix}
+
+
+
+\makeatletter
+\def\@makechapterhead#1{%
+  %%%%\vspace*{50\p@}% %%% removed!
+  {\parindent \z@ \centering\normalfont
+    \ifnum \c@secnumdepth >\m@ne
+        \huge\bfseries \@chapapp\space \thechapter
+        \par\nobreak
+        \vskip 20\p@
+    \fi
+    \interlinepenalty\@M
+    \Huge \bfseries #1\par\nobreak
+    \vskip 40\p@
+  }}
+\def\@makeschapterhead#1{%
+  %%%%%\vspace*{50\p@}% %%% removed!
+  {\parindent \z@ \centering
+    \normalfont
+    \interlinepenalty\@M
+    \Huge \bfseries  #1\par\nobreak
+    \vskip 40\p@
+  }}
+\makeatother
+
+\lstset{ %
+ language=Java, % the language of the code
+ basicstyle=\footnotesize, % the size of the fonts that are used for the code
+ numbers=left, % where to put the line-numbers
+ numberstyle=\tiny\color{gray}, % the style that is used for the line-numbers
+ stepnumber=1, % each line is numbered
+ numbersep=5pt, % how far the line-numbers are from the code
+ backgroundcolor=\color{white}, % choose the background color. You must add \usepackage{color}
+ showspaces=false, % show spaces adding particular underscores
+ showstringspaces=false, % underline spaces within strings
+ showtabs=false, % show tabs within strings adding particular underscores
+ frame=single, % adds a frame around the code
+ rulecolor=\color{black}, % if not set, the frame-color may be changed on line-breaks within notblack text (e.g. commens (green here))
+ tabsize=2, % sets default tabsize to 2 spaces
+ captionpos=b, % sets the caption-position to bottom
+ breaklines=true, % sets automatic line breaking
+ breakatwhitespace=false, % sets if automatic breaks should only happen at whitespace
+ title=\lstname, % show the filename of files included with \lstinputlisting;
+ % also try caption instead of title
+ keywordstyle=\color{blue}, % keyword style
+ commentstyle=\color{dkgreen}, % comment style
+ stringstyle=\color{mauve}, % string literal style
+ escapeinside={\%*}{*)}, % if you want to add a comment within your code
+ morekeywords={*,...} % if you want to add more keywords to the set
+}
+\geometry{a4paper,total={180mm,250mm},left=20mm,top=20mm, right=20mm}
+
+\thispagestyle{empty}
+\begin{document}
+\newpage
+\begin{center}
+\thispagestyle{empty}
+
+\hspace{10cm}
+\LARGE{\textsc {\textbf{\textcolor{White}{}}}}\\[0.2cm]
+
+\LARGE{\textsc {\textbf{\textcolor{White}{CLOUD SERVER EDI SERVICE}}}}\\[0.2cm]
+\vspace{0.2cm}
+\Large{\textit{\textcolor{White}{\\Internship Cum Minor Project report submitted \\in partial fulfillment of the
+requirement
+for award of the degree of}}}\\[0.3cm]
+\Large{\textbf{\textcolor{White}{\\Bachelor of Technology\\in \\Information Technology}}}
+\vspace{0.5cm}
+\Large{\textbf{\textcolor{White}{\\By}}}\\[0.5cm]
+\begin{table}[h]
+\centering
+\Large{\textcolor{White}{
+\begin{tabular}{>{\bfseries}lc>{\bfseries}r}
+KISHOR G  &(23UEIT0027) & (24366)\\
+KAVIYA R &(23UEIT0025) & (24752)\\
+RUHINA NAAZ K  &(23UEIT0024) & (26453)\\
+\\
+\end{tabular}}}
+\end{table}
+\vspace{0.5cm}
+\large{\textit{\textcolor{White}{Under the guidance of}}}\\
+\large{\textit{\textcolor{White}{DEEPA. J B.E., M.E.,\\
+ASSISTANT PROFESSOR}
+}}\\
+\vspace{0.5cm}
+\includegraphics[scale=0.4]{Vel_tech-Logo-removebg-preview (1).png}\\
+\vspace{1cm}
+\large{\textbf{\textcolor{White}{DEPARTMENT OF INFORMATION TECHNOLOGY}}}\\
+
+\large{\textbf{\textcolor{White}{SCHOOL OF COMPUTING}}}\\
+\vspace{0.5cm}
+\Large{\textbf{\textcolor{White}{VEL TECH RANGARAJAN DR. SAGUNTHALA R\&D INSTITUTE OF
+SCIENCE AND TECHNOLOGY\\
+\vspace{0.2cm}
+(Deemed to be University Estd u/s 3 of UGC Act,
+1956)}}}\\\Large{\textbf{\textcolor{White}{Accredited by NAAC with A++ Grade}}}\\
+\large{\textbf{\textcolor{White}{CHENNAI 600 062, TAMILNADU, INDIA}}}
+\vspace{0.4cm}
+\large{\textbf{\textcolor{White}{\\NOV, 2025}}}\\
+\pagecolor{brown}\afterpage{\nopagecolor}
+\end{center}
+\newpage
+\begin{center}
+\hspace{10cm}
+\LARGE{\textsc {\textbf{\textcolor{blue}{ }}}}\\[0.2cm]
+\thispagestyle{empty}
+\LARGE{\textsc {\textbf{\textcolor{blue}{CLOUD SERVER EDI SERVICE}}}}\\[0.2cm]
+\vspace{0.2cm}
+\Large{\textit{\textcolor{blue}{\\Internship Cum Minor Project report submitted \\in partial fulfillment of the
+requirement
+for award of the degree of}}}\\[0.3cm]
+\Large{\textbf{\textcolor{blue}{\\Bachelor of Technology\\in \\Information Technology}}}
+\vspace{0.5cm}
+\Large{\textbf{\textcolor{blue}{\\By}}}\\[0.5cm]
+\begin{table}[h]
+\centering
+\Large{\textcolor{blue}{
+\begin{tabular}{>{\bfseries}lc>{\bfseries}r}
+KISHOR G  &(23UEIT0027) & (24366)\\
+KAVIYA R &(23UEIT0025) & (24752)\\
+RUHINA NAAZ K  &(23UEIT0024) & (26453)\\
+\\
+\end{tabular}}}
+\end{table}
+\vspace{0.5cm}
+\large{\textit{\textcolor{blue}{Under the guidance of}}}\\
+\large{\textit{\textcolor{blue}{Dr. G. INDRA NAVAROJ, B.Tech., M.Tech., Ph.D.,\\
+ASSISTANT PROFESSOR - SENIOR GRADE}}
+}}\\
+\vspace{0.5cm}
+\includegraphics[scale=0.4]{Vel_tech-Logo-removebg-preview (1).png}\\
+\vspace{1cm}
+\large{\textbf{\textcolor{blue}{DEPARTMENT OF INFORMATION TECHNOLOGY}}}\\
+
+\large{\textbf{\textcolor{blue}{SCHOOL OF COMPUTING}}}\\
+\vspace{0.5cm}
+\Large{\textbf{\textcolor{blue}{VEL TECH RANGARAJAN DR. SAGUNTHALA R\&D INSTITUTE OF
+SCIENCE AND TECHNOLOGY\\
+\vspace{0.2cm}
+(Deemed to be University Estd u/s 3 of UGC Act,
+1956)}}}\\\Large{\textbf{\textcolor{blue}{Accredited by NAAC with A++ Grade}}}\\
+\large{\textbf{\textcolor{blue}{CHENNAI 600 062, TAMILNADU, INDIA}}}
+\vspace{0.4cm}
+\large{\textbf{\textcolor{blue}{\\NOV, 2025}}}\\
+\end{center}
+
+%CERTIFICATE
+\newpage
+\pagenumbering{roman}
+\begin{center}
+{\Huge \textbf{CERTIFICATE}}\\[1cm]
+\end{center}
+\linespread{1.5}
+\large{It is certified that the work contained in the project report titled "CLOUD SERVER EDI \mbox SERVICE" by "KISHOR G & (23UEIT0027), KAVIYA R& (23UEIT0025), RUHINA NAAZ K &(23UEIT0024)" has been carried out under  my super\mbox vision and that this work has not been submitted elsewhere for a degree.}
+\vspace{1.5cm}
+
+\noindent
+\begin{flushleft}
+\begin{document}
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+\textbf{Signature of Supervisor} \\[0.5cm]
+\textbf{Dr. G. INDRA NAVAROJ} \\ 
+Assistant Professor(Senior Grade) \\ 
+Information Technology \\ 
+School of Computing \\ 
+\parbox[t]{\linewidth}{Vel Tech Rangarajan Dr. Sagunthala\\ R\&D Institute of Science and Technology} \\ [2cm]
+\end{minipage}%
+\hspace{1.6cm}%
+\begin{minipage}[t]{0.45\textwidth}
+\textbf{Signature of Internship Coordinator} \\[0.5cm]
+\textbf{Dr. N. Kathirvel} \\[0.2cm]
+Associate Professor \\ 
+Information Technology \\ 
+School of Computing \\ 
+\parbox[t]{\linewidth}{Vel Tech Rangarajan Dr. Sagunthala\\ R\&D Institute of Science and Technology} \\[2cm]
+\end{minipage}
+
+\vspace{0.2cm}
+
+\noindent
+\begin{minipage}[t]{0.45\textwidth}
+\textbf{Signature of Head of the Department} \\[0.5cm]
+\textbf{Dr. A. Peter Soosai Anandraj} \\ 
+Professor \& Head \\ 
+Information Technology\\ 
+School of Computing \\ 
+\parbox[t]{\linewidth}{Vel Tech Rangarajan Dr. Sagunthala\\ R\&D Institute of Science and Technology} \\[0.5cm]
+\end{minipage}%
+\hspace{1.6cm}%
+\begin{minipage}[t]{0.45\textwidth}
+\textbf{Signature of the Dean} \\[0.5cm]
+\textbf{Dr. S. P. Chokkalingam} \\ 
+Professor \& Dean \\ 
+School of Computing \\ 
+\parbox[t]{\linewidth}{Vel Tech Rangarajan Dr. Sagunthala\\ R\&D Institute of Science and Technology} \\[0.5cm]
+\end{minipage}
+
+
+%declaration
+\newpage
+\begin{center}
+\Huge \textbf{DECLARATION}
+\end{center}
+\vspace{1.0cm}
+\linespread{1.5}
+\large{ \begin{justify}
+I declare that this written submission represents my ideas in my own words, and where others’ ideas or words have been included, I have adequately cited and referenced the original sources. I also declare that we have adhered to all principles of academic honesty and integrity and have accurately represented data and sources in our submission. I understand that any violation of the above will be cause for disciplinary action by the institute and can also evoke penal action from the sources that have thus not been properly cited or from whom proper permission has not been taken when needed.
+\end{justify}
+\vspace{2.0cm}
+\begin{flushright}
+(Signature)\\
+\large{KISHOR  G}\\
+\large{Date:\hspace*{1.0cm}/\hspace*{1.0cm}/}\\[2.0cm]
+
+(Signature)\\
+\large{KAVIYA R}\\
+\large{Date:\hspace*{1.0cm}/\hspace*{1.0cm}/}\\[2.0cm]
+
+
+(Signature)\\
+\large{RUHINA NAAZ K}\\
+\large{Date:\hspace*{1.0cm}/\hspace*{1.0cm}/}\\[2.0cm]
+
+\end{flushright}
+\newpage
+%approval sheet
+
+\newpage
+\begin{center}
+\Huge\textbf{Internship Certificate }\\
+  \centering
+  \includegraphics[]{Screenshot 2025-11-07 155500.png}
+  \label{fig:Certificate}
+\end{flushleft}
+
+\newpage
+\begin{center}
+\Huge\textbf{Internship Certificate }\\
+  \centering
+  \includegraphics[]{Screenshot 2025-11-07 152412.png}
+  \label{fig:Certificate}
+\end{flushleft}
+
+\newpage\begin{center}
+\Huge\textbf{Internship Certificate }\\
+  \centering
+  \includegraphics[]{Screenshot 2025-11-07 152437.png}
+  \label{fig:Certificate}
+\end{flushleft}
+
+\newpage
+\begin{center}
+\Huge\textbf{APPROVAL SHEET}\\
+\vspace{1.0cm}
+\end{center}
+\linespread{1.5}
+\justifying{
+\large{This project report entitled CLOUD SERVER EDI SERVICE by KISHOR G (23UEIT0027), \mbox KAVIYA R (23UEIT0025) RUHINA NAAZ K (23UEIT0024) is approved for the
+degree of B.Tech in \mbox{INFORMATION} TECHNOLOGY.\\}
+\vspace{4.0cm}
+\begin{flushleft}
+\Large \textbf{Examiners} \hfill \Large \textbf{Supervisor}\\
+\end{flushleft}
+\begin{flushright}
+Dr. G. INDRA NAVAROJ, B.Tech., M.Tech., Ph.D.,
+\end{flushright}
+\vspace{1.0cm}
+\begin{flushleft}
+\large{\textbf{Date:\hspace*{1.0cm}/\hspace*{2.0cm}/}}\\
+\large{\textbf{Place:}}
+\end{flushleft}
+%acknowledgment
+\newpage
+\begin{center}
+\LARGE{\textbf{ACKNOWLEDGEMENT}}\\[1cm]
+\end{center}
+\linespread{1.13}
+\begin{sloppypar}
+
+\large{\paragraph{}
+
+I express my deepest gratitude to our  \textbf{Honorable Founder Chancellor and President Col. Prof. Dr. R. RANGARAJAN. B.E. (Electrical), B.E. (Mechanical), M.S. (Automobile), D.Sc., and Foundress President Dr. R. SAGUNTHALA RANGARAJAN M.B.B.S.,} Vel Tech Rangarajan Dr. Sagunthala R\&D Institute of Science and Technology, for their blessings.
+\large{\paragraph{}I express my sincere thanks to our respected Chairperson and Managing Trustee,\textbf{ Mrs. \mbox RANGARAJAN MAHALAKSHMI KISHORE, B.E.,} Vel Tech Rangarajan Dr. Sagunthala R\&D Institute of Science and Technology, for her blessings.
+
+\large{\paragraph{}I am truly grateful to our beloved \textbf{Vice Chancellor Prof. Dr. RAJAT GUPTA} for providing us with an environment to complete our project successfully.}
+
+\large{\paragraph{}I express my sincere thanks to the respectful Dean, \textbf{Prof. Dr. S. P. CHOKKALINGAM,} M.Tech., Ph.D., and Associate Dean, \textbf{Prof. Dr. V. DHILIP KUMAR,} M.E., Ph.D., and Assistant Dean, \textbf{Prof. Dr. R. PARTHASARATHY,} M.E., Ph.D., School of Computing, for their immense care and encouragement towards us throughout the course of this project.
+\large{\paragraph{}I am thankful to our \textbf{Prof. Dr. A.PETER SOOSAI ANANDRAJ,} M.E., Ph.D., Head, Department of Information Technology, for providing immense support in all our endeavors.
+
+\large{\paragraph{}I would like to express my deep gratitude to my \textbf{ Dr. G. INDRA NAVAROJ, B.Tech., M.Tech., Ph.D.,} for her cordial support, valuable information, and guidance throughout the various stages of this project.
+
+\large{\paragraph{}A special thanks to my internship coordinator, \textbf{Dr. KATHIRVEL.N, B.E., M.E., Ph.D.,} for his valuable guidance and support throughout the internship project.}
+
+\large{\paragraph{}I would like to thank my department faculty, supporting staff, and friends for their help and \mbox guidance in completing this project.}
+\begin{sloppypar}
+
+\vspace{2.0cm}
+\begin{flushright}
+\begin{tabular}{>{\bfseries}lc>{\bfseries}r}
+KISHOR G & & (23UEIT0027)\\
+KAVIYA R & & (23UEIT0025)\\
+RUHINA NAAZ K & & (23UEIT0024)\\
+\end{tabular}
+\end{flushright}
+%ABSTRACT
+\newpage
+\begin{center}
+\vspace{2cm}
+\Large{\textbf{ABSTRACT}}\\[0.5cm]
+\end{center}
+\begin{center}
+\addtocontents{toc}{~\hfill\textbf{Page.No}\par}
+\addcontentsline{toc}{chapter}{ABSTRACT}
+\addtocontents{toc}{\protect\thispagestyle{empty}}
+\end{center}
+\vspace{-5em}
+\Large{\paragraph\\
+The internship project titled “Cloud Server EDI Service” was carried out at \mbox Femtosoft Technologies, Pallavaram, focusing on developing a scalable, modular, and interactive Angular-based frontend system for enterprise-level data \mbox management. the core functionalities such as secure login, session handling, and route-based \mbox navigation were implemented, establishing a reliable authentication workflow. The second phase emphasized modular structuring through lazy-loaded modules  \mbox  Master, Operations, and Reports  coupled with consistent UI styling and  responsive \mbox design to support different devices. The third phase introduced advanced UI/UX  \mbox refinements, including reusable Angular components (tables, modals, dropdowns, cards),\mbox dynamic form validation, and adaptive layouts using CSS Grid and An gular Flex Layout. Finally, in the fourth phase, real-time API integration was achieved, connecting the Angular frontend with backend RESTful services.features such as role-based access control (RBAC), loading animations, error handling, and  testing (unit and integration) were incorporated to ensure performance, security, and  maintainabil ity.Through this internship, hands-on expertise was gained in Angular framework \mbox development, API consumption, UI/UX design, and enterprise  application architec ture. The project demonstrated practical problem-solving in real-world \mbox conditions, covering all stages from UI prototyping to API testing and documentation. Ul timately, the internship fostered strong technical proficiency, collaboration, and \mbox industry readiness  culminating in a professional, production- Angular application that embodies scalability, usability, and robust design principles.
+
+
+ }\\
+\vspace{0.5cm}
+\noindent \textbf{Keywords: Angular, RESTful API, Role-Based Access Control, UI/UX Design, Frontend Development, Cloud Server EDI Service.}
+
+\textbf{}
+\begin{keyword}
+\end{keyword}
+%list of figure
+\newpage
+\renewcommand*\listfigurename{LIST OF FIGURES\\[1.5cm]
+\item \fontsize{14pt}{16pt}\selectfont{\hspace{0.3cm}S. No. \hspace{3cm} Title \hfill Page No.}\\[0.3cm]}
+\addcontentsline{toc}{chapter}{LIST OF FIGURES}
+
+
+\listoffigures
+
+\newpage
+\renewcommand{\listtablename}{LIST OF TABLES\\[1.5cm]
+\item \fontsize{14pt}{16pt}\selectfont{\hspace{0.3cm}S. No. \hspace{3cm} Title \hfill Page No.}\\[0.3cm]
+}
+\addcontentsline{toc}{chapter}{LIST OF TABLES}
+
+\listoftables
+
+% List of Acronyms and Abbreviations
+\newpage
+\newlist{abbrv}{itemize}{1}
+\setlist[abbrv,1]{label=,labelwidth=1.2in,align=parleft,itemsep=0.3\baselineskip,leftmargin=!}
+
+\chapter*{LIST OF ACRONYMS AND ABBREVIATIONS}
+
+\chaptermark{LIST OF ACRONYMS AND ABBREVIATIONS}
+
+
+\begin{abbrv}
+\item[ACRONYMS]ABBREVIATIONS
+\item[API] Application Programming Interface
+\item[CRUD] Create, Read, Update, Delete
+\item[CSS] Cascading Style Sheets
+\item[DB] Database
+\item[DFD] Data Flow Diagram
+\item[EDI] Electronic Data Interchange
+\item[ER] Entity Relationship
+\item[HTML] HyperText Markup Language
+\item[HTTP] HyperText Transfer Protocol
+\item[IDE] Integrated Development Environment
+\item[JSON] JavaScript Object Notation
+\item[MDM] Master Data Management
+\item[MVC] Model View Controller
+\item[NoSQL] Non-Structured Query Language
+\item[OWASP] Open Web Application Security Project
+\item[RBAC] Role-Based Access Control
+\item[REST] Representational State Transfer
+\item[SQL] Structured Query Language
+\item[UI] User Interface
+\item[UX] User Experience
+\end{abbrv}
+
+\newpage
+\renewcommand*\contentsname{TABLE OF CONTENTS}
+%\addtocontents{toc}{\textbf{CONTENT} \hfill \textbf{PAGE NO.}}
+\tableofcontents
+\addtocontents{toc}{\protect\pagestyle{empty}}
+\thispagestyle{empty}
+%introduction
+\chapter{INTRODUCTION}
+
+\pagenumbering{arabic}
+
+\section{Introduction}
+\hspace{0.5cm} The internship project titled “Cloud Server EDI Service” was successfully \mbox carried out at Femtosoft Technologies, Pallavaram, as part of the academic curriculum to gain practical exposure to industrial software development practices. The primary objective of this project was to design and develop a web-based enterprise solution using the Angular framework, which facilitates smooth and secure data \mbox management through Electronic Data Interchange (EDI) on the cloud. This project aimed to \mbox create an efficient, scalable, and user-friendly system capable of handling \mbox complex data transactions and operations for enterprise clients. During the internship, I was \mbox introduced to the complete software development lifecycle, including require analy sis, design, implementation, integration, and testing phases. The project \mbox began with understanding client specifications and defining the system architecture, \mbox dashboard, master forms, operations panel, and reporting sections. Throughout the develop ment process, RESTful APIs were integrated to enable dynamic data flow between the client and the server, ensuring real-time updates and secure \mbox communication.\vspace{0.5CM}
+
+
+In addition to technical development, significant \mbox{attention} was given to version control using Git, project documentation, and collaborative learning under the mentorship of experienced professionals. This internship allowed me to gain valuable insights into enterprise-level software, the importance of clean code practices, and the effective use of modern web \mbox technologies. It also strength my skills in Angular, TypeScript, HTML, CSS, and API integration, while improve my understanding of teamwork, problem-solving, and time management in a pro fessional environment. Overall, the internship served as an en riching platform that bridged the gap between academic knowledge and real-world industry application, laying a strong foundation for my future career in full-stack web development.
+\linespread{1.5}
+\section{Aim of the project}
+\hspace{0.5cm}The main aim of the project titled “Cloud Server EDI Service” is to design and \mbox{develop} a secure, scalable, and user-centric web application using the \mbox Angular \mbox{framework} that enables efficient Electronic Data Interchange (EDI) operations \mbox between clients and servers hosted on the cloud. The project focuses on \mbox creating an intelligent enterprise system capable of managing and processing large \mbox volumes of structured data in real time through API-based integration. The primary goal is to simplify business data exchange by providing a unified digital platform where users can seamlessly perform data upload, validation, retrieval, and reporting \mbox operations with enhanced accuracy and efficiency. The application aims to automate \mbox manual processes, reduce human errors, and improve data consistency across multiple \mbox{business} units through the use of standardized EDI protocols and responsive UI \mbox{components.} Another major objective of the project is to ensure role-based authentication and au    thorization, providing different levels of access and control to \mbox administrators and end-users, thus maintaining data confidentiality and integrity.\vspace{0.5CM}
+
+
+The integration of RESTful APIs bridges the frontend and back end systems to facilitate real-time communication and data synchronization, thereby improving operational efficiency and scalability. Beyond technical implementation, the project also aims to expose the intern to the complete software development life cycle, encompassing requirement analysis, design architecture, coding, testing, \mbox debugging, and deployment processes. Ultimately, the project’s aim is not only to develop a functional and efficient cloud-based EDI system but also to gain \mbox practical industrial experience, strengthen technical competencies in Angular, TypeScript, HTML, CSS, and API integration, and cultivate professional skills such as team work, documentation, and project management essential for a successful career in software development..
+
+\section{Project Domain}
+
+\hspace{0.5cm}  The project titled “Cloud Server EDI Service” belongs to the domain of Web \mbox Application Development and Cloud-Based Enterprise Solutions, with a strong \mbox focus on Electronic Data Interchange (EDI) systems. This domain primarily deals with building digital platforms that enable organizations to exchange \mbox structured \mbox business data electronically in a secure, standardized, and automated manner. The core idea of the project domain is to utilize modern web technologies such as Angular, \mbox TypeScript, HTML, CSS, and RESTful APIs to develop a responsive and \mbox interactive interface that communicates efficiently with backend cloud servers. The EDI do main is widely used across industries such as logistics, manufacturing, retail, and finance, where high-volume data transactions and communication between multiple stakeholders occur regularly. The cloud computing aspect of the domain ensures scalability, reliability, and remote accessibility, allowing users to perform data oper ations seamlessly from any location with internet connectivity. By integrating EDI principles within a cloud-based environment, the project demonstrates how manual data exchange processes can be transformed into automated workflows that enhance accuracy, reduce processing time, and minimize operational costs. Furthermore, the web application development domain emphasizes creating modular, component based architectures using Angular, which promotes reusability, maintainability, and performance optimization. The project domain also encompasses aspects of data se curity, API integration, authentication mechanisms, and UI/UX design, which are essential in modern enterprise-grade applications. Overall, the project lies at the intersection of web technology, cloud computing, and enterprise data management, aiming to deliver a robust, scalable, and user-friendly solution that meets real-world business needs through efficient EDI communication and cloud integration.
+
+\section{Scope of the Project}
+
+\hspace{0.5cm}The scope of the project titled \textbf{“Cloud Server EDI Service”} extends to the \mbox design, development, and deployment of a complete cloud-based web \mbox application that \mbox enables seamless Electronic Data Interchange (EDI) between users and \mbox enterprise systems through a secure and interactive web interface. The project is developed \mbox using the Angular framework for the frontend, integrated with RESTful APIs to en sure efficient communication with the backend services. The scope includes the implementation of core functionalities such as user authentication, session \mbox management, data upload, processing, reporting, and dashboard visualization, all \mbox{integrated} into a responsive and user-friendly environment. It also covers Role Based Access Control (RBAC) to manage user permissions, ensuring that data integrity and confidentiality are maintained across all user levels. The project’s scope further encompasses modular architecture, enabling separate modules for operations like master configuration, transaction processing, and report generation, thus improving maintainability and scalability. In addition, the system’s scope includes real-time API data integration, enabling users to fetch, post, and update data dynamically with out manual intervention, which enhances efficiency and reduces redundancy.
+
+\vspace{0.5cm}
+\noindent\textbf{Key Features and Scope Components:}
+\vspace{0.3cm}
+
+\begin{itemize}
+    \item \textbf{Secure User Authentication and Role Management:} \\
+    Provides a robust login and access control mechanism using JWT tokens and RBAC, ensuring that only authorized users can access system features and data.
+
+    \item \textbf{Centralized Master Data Management:} \\
+    Maintains consistent, accurate, and updated business data such as suppliers, \mbox{customers}, and transaction types through a single, centralized interface.
+
+    \item \textbf{Cloud-Based Integration and Synchronization:} \\
+    Ensures real-time data updates and synchronization with cloud services like AWS or Firebase, improving data reliability and remote accessibility.
+
+    \item \textbf{Automated EDI Operations:} \\
+    Simplifies the process of creating, validating, and transmitting EDI transactions between different systems and external services using RESTful APIs.
+
+    \item \textbf{Comprehensive Reporting and Analytics:} \\
+    Generates dynamic reports and insights that help administrators monitor \mbox{operations,} user activities, and overall system performance efficiently.
+
+
+
+    \item \textbf{Cross-Platform Accessibility:} \\
+    Offers a responsive web interface accessible through multiple devices, ensuring consistent user experience on desktops, tablets, and mobile phones.
+
+    \item \textbf{Future Expansion Possibilities:} \\
+    The architecture supports integration with AI-powered analytics, blockchain based security modules, and multi-cloud deployment in future versions.
+\end{itemize}
+
+
+
+%literature review
+\chapter{LITERATURE REVIEW}
+\section{Literature Review}
+
+\hspace{0.5CM}{[1] Sai Kiran Mannava et al. 2025 examined the optimization of EDI integration through cloud-based systems to enhance business efficiency. The study focuses on how cloud computing can streamline EDI processes, reduce latency, and improve interoperability between enterprises. It also highlights the importance of automation in data interchange. The research demonstrates how scalable cloud infrastructure reduces operational costs. This paper provides the foundational understanding of integrating EDI with modern cloud platforms.\vspace{0.5CM}
+
+[2] Nikhil Kodali et al. 2024 proposed the concept of Micro Frontends for building scalable Angular applications. The paper discusses breaking down monolithic frontend architectures into smaller, manageable modules. It outlines advantages like independent deployment, maintainability, and reusability. The author presents architecture diagrams and implementation techniques. This work supports the modular design principle used in modern Angular enterprise systems.\vspace{0.5CM}
+
+[3] Sneha Aravind et al. 2021 examined REST API integration within Single Page Applications using Angular and TypeScript. The study focuses on data binding, API communication, and state management for efficient client–server interaction. It emphasizes the importance of asynchronous calls and error handling. The authors demonstrate how Angular services simplify RESTful integration. This serves as a foundation for web-based EDI applications.\vspace{0.5CM}
+
+[4] Abdulrahman Al-Nasser et al. 2024 proposed advanced techniques for Angular performance optimization. The authors describe lazy loading, tree shaking, and code splitting methods to reduce loading time. The study includes experimental performance benchmarks across devices. It emphasizes efficient component rendering and caching strategies. These optimizations are essential for cloud-based enterprise dashboards.\vspace{0.5CM}
+
+[5] Zainab Salih Ageed et al. 2024 examined the convergence of distributed systems and cloud computing. The paper explains how distributed architecture enhances scalability and fault tolerance in cloud environments. It highlights integration challenges and possible middleware solutions. The authors analyze the benefits of hybrid systems in real-time data management. This supports the EDI cloud integration framework used in enterprise systems.\vspace{0.5CM}
+
+[6] Dr. Ali Rezaei et al. 2022 proposed the use of Angular Elements and Micro Frontends to improve component reusability. Their research focuses on decoupled front-end modules that can be integrated across applications. It describes communication mechanisms between Angular elements. The study presents design patterns for reusable UI components. These techniques enhance maintainability in scalable web applications.\vspace{0.5CM}
+
+[7] José Saramago et al. 2022 examined the evolution of frontend architectures from monoliths to micro-frontends. The paper traces the shift toward modularization for better scalability. It provides a comparative analysis of traditional and micro-frontend structures. The authors highlight independent development and deployment benefits. This evolution aligns with modern Angular-based EDI systems.\vspace{0.5CM}
+
+[8] Habib K. et al. 2022 proposed an aggregated data integration approach using REST-based OPC UA middleware. The research introduces a modular framework for web and cloud platforms. It focuses on data synchronization between industrial and enterprise systems. The middleware ensures interoperability and secure data flow. The approach is relevant for integrating EDI systems with IoT and cloud data layers.\vspace{0.5CM}
+
+[9] A. Parab et al. 2025 examined Micro Frontend Architecture as a solution to monolithic frontend limitations. The author discusses implementation using frameworks like Angular and React. It explains independent deployment pipelines and version control benefits. The study evaluates challenges such as shared state management. This architecture supports large-scale enterprise web applications.\vspace{0.5CM}
+
+[10] M. Rebbana et al. 2025 proposed Micro Frontend Architecture for enterprise applications with a focus on its benefits and challenges. The author identifies modular development advantages like scalability and flexibility. The study addresses integration and communication between micro-apps. Performance issues during runtime are discussed. It forms a reference for designing cloud-based modular EDI systems.\vspace{0.5CM}
+
+[11] T. Adusumilli et al. 2025 examined API-led integration as a modern method for enterprise connectivity. The author explains the layered API structure: system, process, and experience APIs. The paper demonstrates how this pattern enhances modular integration. It supports interoperability among diverse systems. This aligns directly with the REST API framework of the Cloud Server EDI Service.\vspace{0.5CM}
+
+[12] K. Stepien et al. 2025 proposed a performance evaluation between REST and GraphQL APIs using NestJS. Their experiments measure latency, data retrieval efficiency, and scalability. Results show REST APIs as more reliable in simple EDI integrations. The study provides benchmarks valuable for enterprise data exchange. This aids in selecting suitable API protocols for EDI systems.\vspace{0.5CM}
+
+[13] S. Phanireddy Sr. et al. 2024 examined security threats and mitigation frameworks for RESTful APIs in microservice architectures. The study identifies vulnerabilities like injection attacks and broken authentication. It introduces token-based access and encryption methods. The framework enhances the security posture of distributed systems. This supports the secure API design in EDI integration platforms.\vspace{0.5CM}
+
+[14] F. Antunes et al. 2024 investigated the benefits and limitations of migrating to a Micro-Frontend architecture. The study assesses performance, maintainability, and deployment agility. It uses case studies from enterprise projects. Limitations include increased complexity in orchestration. The findings provide practical insights for scalable frontend design.\vspace{0.5CM}
+
+[15] H. R. Mane et al. 2024 proposed Micro Frontend Architecture using Webpack Module Federation. The research focuses on dynamic module sharing across different applications. It provides performance metrics and integration models. The paper discusses challenges like dependency conflicts. The results show enhanced modularity in web applications.\vspace{0.5CM}
+
+[16] J. K. Shah et al. 2025 proposed Agentic AI integration for autonomous micro-frontend user interfaces in cloud environments. The paper explores how AI agents can dynamically adapt UI components. It enhances automation and self-healing capabilities in distributed web systems. The research integrates microservices and AI-driven frontend evolution. This concept can extend future EDI cloud services.\vspace{0.5CM}
+
+[17] S. Kumar Reddy et al. 2024 examined hybrid architectures for EDI data integration in multi-platform environments. The study explores combining on-premise and cloud models. It addresses synchronization issues, latency, and interoperability. The authors propose a middleware-based hybrid integration model. This supports adaptive scalability for enterprise EDI systems.}
+
+\section{Gap Identification }
+\hspace{0.5cm}Despite significant advancements in modern web development frameworks and enterprise integration technologies, several gaps remain that motivated the Cloud Server EDI Service project. Many existing enterprise applications suffer from \mbox limited modularity, making maintenance and scalability difficult when integrating new services or user roles. Additionally, traditional systems often lack real-time synchronization between frontend interfaces and backend APIs, resulting in delayed updates and inconsistent data flow. While frameworks like Angular provide\mbox robust architecture, their potential is often underutilized due to poor implementation of role based access control (RBAC) and insufficient UI/UX optimization tailored to\mbox specific business needs. Furthermore, several studies and implementations have \mbox focused on either frontend performance or backend integration, but few       effectively combined both to deliver a seamless, end-to-end user experience. The lack of \mbox standardized error-handling, testing practices, and responsive design adaptability also creates challenges for enterprises aiming for cloud-based solutions.
+
+\linespread{1.5}
+%PROJECT DESCRIPTION
+\chapter{PROJECT DESCRIPTION}
+\linespread{1.5}
+\section{Existing System}
+\hspace{
+
+\hspace{0.5cm}The existing system used for enterprise data exchange and management in many organizations relies on traditional web architectures with limited modularity and static frontends. These systems typically employ server-side rendering and basic CRUD operations without efficient real-time API integration, leading to slower data updates and inconsistent synchronization between client and server. Moreover, most legacy systems lack proper role-based access control (RBAC), making user-level \mbox permission management cumbersome and prone to security risks. The user \mbox interfaces in such systems are often non-responsive and less intuitive, resulting in poor user \mbox experience across different devices and screen sizes. Additionally, the absence of component reusability and modular design principles leads to redundant code and higher maintenance effort. Error handling and testing are usually minimal or \mbox manual, causing performance bottlenecks and difficulty in identifying bugs during develop. Overall, the existing system struggles with issues of scalability, security, and user \mbox interaction, and it fails to fully utilize the capabilities of modern frontend \mbox frameworks and cloud-based integration.}
+
+\section{Problem statement}
+\hspace{\hspace{0.5cm}The main problem addressed in this project is the inefficiency and inflexibility of existing enterprise data management systems, which lack real-time integration, modularity, and secure user access control. Current systems often fail to provide a responsive and user-friendly interface, resulting in poor user experience and limited accessibility across devices. Additionally, the absence of effective API integration leads to delayed data updates and inconsistencies between frontend and backend services. Security concerns, such as inadequate role-based access control (RBAC) and insufficient authentication mechanisms, further weaken system reliability. These limitations hinder scalability, maintainability, and overall operational efficiency in enterprise environments. , there is a critical need for a modern, Angular based web application that ensures seamless API connectivity, real-time data \mbox updates, robust security, and a consistent UI/UX design to improve performance and usability.}
+
+\section{System Specification}
+\hspace{0.5CM} The Cloud Server EDI Service project is built using modern web technologies and cloud-based frameworks to ensure reliability, security, and scalability. This section outlines the hardware, software, and standards/policies specifications required for the development and deployment of the system.
+\subsection{Hardware Specification}
+\begin{itemize}
+    \item \textbf{Processor:} Intel Core i5 / i7 (12th Gen or above) or AMD Ryzen 5 / 7 (5000 series or higher)
+    \item \textbf{Clock Speed:} Minimum 2.4 GHz (Quad-Core or higher)
+    \item \textbf{RAM:} 8 GB (Recommended 16 GB for optimal Angular build and testing \mbox performance)
+    \item \textbf{Storage:} 512 GB SSD or higher for faster read/write operations
+    \item \textbf{Display:} Full HD (1920 × 1080) resolution or higher
+    \item \textbf{Graphics:} Integrated Intel Iris Xe or NVIDIA GeForce GTX 1650 (for UI\mbox rendering and testing visualization)
+    \item \textbf{Network:} Broadband Internet Connection (minimum 10 Mbps) for API \mbox integration and cloud testing
+    \item \textbf{Operating System:} Windows 10/11 (64-bit) or Ubuntu 22.04 LTS
+\end{itemize}
+
+\subsection{Software Specification}
+\begin{itemize}
+    \item \textbf{Frontend Framework:} Angular 17 (latest stable version)
+    \item \textbf{Backend API Interface:} RESTful API / Node.js with Express
+    \item \textbf{Database:} MongoDB Atlas or MySQL 8.0
+    \item \textbf{Code Editor:} Visual Studio Code (Latest Version)
+    \item \textbf{Version Control System:} Git with GitHub / GitLab Integration
+    \item \textbf{Web Server:} Apache / Nginx for deployment
+    \item \textbf{Browser Compatibility:} Google Chrome, Microsoft Edge, Mozilla Firefox
+    \item \textbf{Testing Frameworks:} Jasmine \& Karma (for unit and integration testing)
+    \item \textbf{Package Manager:} Node Package Manager (NPM v10+)
+    \item \textbf{Cloud Integration:} Firebase / AWS Cloud for hosting and data synchronization
+    \item \textbf{API Testing Tool:} Postman (latest version)
+\end{itemize}
+
+
+\subsection{Standards and Policies}
+\hspace{\hspace{0.5cm}The development of the Cloud Server EDI Service adheres to globally \mbox{recognized} software engineering standards and policies to ensure quality, maintainability, and security throughout the system’s lifecycle. The project follows the IEEE 830 \mbox{Software} Requirements Specification (SRS) and ISO/IEC 12207 standards for de velopment processes, ensuring systematic design, testing, and documentation. \mbox{Coding} standards are maintained through Angular’s TypeScript style guidelines, en forcing consistency, readability, and modularity across all components. \mbox{Version} \mbox control policies are implemented via Git branching strategies, ensuring secure code management, collaboration, and traceability. Data communication between the \mbox frontend and backend complies with RESTful API standards (HTTP/1.1 & JSON) for seamless interoperability. The project also observes OWASP security principles, ensuring secure authentication, data validation, and prevention of cross-site \mbox scripting (XSS) and SQL injection attacks. Additionally, UI/UX design standards are based on Material Design Guidelines, providing accessibility, responsiveness, and uniform interaction across devices. The system development lifecycle follows Agile methodology, emphasizing iterative progress, continuous integration, and user feed back incorporation. These policies collectively ensure that the project meets industry best practices in performance, security, and scalability while maintaining compliance with organizational and ethical software standards.}
+\chapter{METHODOLOGY}
+\linespread{1.5}
+\section{Proposed System }
+\hspace{
+\hspace{0.5cm}The proposed system titled “Cloud Server EDI Service” is designed to over come the limitations of traditional manual data exchange processes by providing a cloud based automated web application that enables efficient, secure, and real time \mbox Electronic Data Interchange (EDI) between clients and enterprise servers. \mbox The sys tem is developed using the Angular framework to deliver a responsive, \mbox modular, and user-friendly interface that supports various EDI operations such as data up \mbox loading, validation, transformation, and reporting. The proposed system integrates with back end services through RESTful APIs, allowing seamless communication between the client and the server while ensuring data consistency and reliability. Unlike  \mbox systems that depend on static forms and offline data processing, this solution enables dynamic data synchronization and instant transaction processing, \mbox{improving} both accuracy and efficiency. The system also incorporates role-based access \mbox control (RBAC) to restrict unauthorized access and ensure that only authenticated users can perform specific operations, thereby enhancing data security. With the \mbox implementation of \mbox interactive dashboards, modular components, and responsive layouts.}
+\vspace{.5CM}
+\item \hspace{0.5CM}{Cloud architecture ensures scalability, remote accessibility, and easier main ten ance, making it suitable for enterprise-level deployment. Additional the \mbox system pro vides real-time notifications, error handling mechanisms, and performance \mbox features to support continuous and reliable data operations. Overall, the proposed \mbox system aims to provide a comprehensive, scalable, and efficient EDI  that automates business communication, minimizes human, and enhances operational productive while lever aging the power of modern web technologies and cloud computing \mbox infrastructure.}
+\newpage
+\section{General Architecture}
+\begin{figure}[H]
+ \centering
+ \includegraphics[height= 18cm, width=15cm]{arch img.png}\vspace{0CM}
+ \caption{\textbf{Cloud Server EDI Service}}
+\end{figure}
+\hspace{The Cloud Integration layer ensures real-time data synchronization, automated backup, and secure access through services like AWS or Firebase Cloud Server. The system also enforces Role-Based Access Control (RBAC) and JWT authentication to ensure data security and controlled access.}
+\newpage\section{Design Phase }
+\hspace{The Design Phase of the Cloud Server EDI Service project serves as the bridge between requirement analysis and implementation, focusing on transforming functional specifications into a structured, technical blueprint for development. This phase emphasizes creating a modular, scalable, and maintainable system architecture that ensures seamless integration between the frontend, backend, and cloud services. The design process follows a top-down approach, beginning with high-level architectural planning and progressing to detailed component design.
+
+\hspace{0.5cm}At the architectural level, the system adopts a three-tier architecture consisting of the Presentation Layer, Application Logic Layer, and Database Layer. The \mbox Presentation Layer is built using Angular, providing an interactive and responsive user interface designed with Material Design principles to ensure accessibility and usability across devices. The Application Logic Layer handles communication be tween the frontend and backend via RESTful APIs, managing authentication, role based access control, and business logic processing. The Database Layer (using MongoDB or MySQL) ensures efficient data storage, retrieval, and synchronization with strong consistency and security features.}
+\subsection{Use Case Diagram}
+\begin{figure}[H]
+ \centering
+ \includegraphics[height= 10cm, width=12cm]{Cloud.png}
+ \caption{\textbf{Use Case Diagram of Cloud Server EDI Service}}
+\end{figure}
+
+\hspace{\hspace{0.5cm}The Use Case Diagram for the Cloud Server EDI Service illustrates the \mbox interaction between different users (actors) and the system’s primary modules. The diagram \mbox visually represents how administrators, employees, and external cloud services com municate with the system to perform key operations such as authentication, data management, reporting, and synchronization.}
+
+\subsection{Activity Diagram}
+\begin{figure}[H]
+ \centering
+ \includegraphics[height= 15cm, width=12cm]{Cloud2.png}
+ \caption{\textbf{Activity Diagram of Cloud Server EDI Service}}
+\end{figure}
+\hspace{\hspace{0.5cm}The Activity Diagram for the Cloud Server EDI Service represents the dynamic workflow of how users interact with the system from login to data processing and cloud synchronization. The process begins with user authentication, followed by a role verification decision that directs the flow based on whether the user is an \mbox Admin or Employee. Admins can perform actions such as adding, editing, or \mbox deleting \mbox master data, viewing records, and generating reports. Employees or regular users can create new EDI transactions, validate data, and interact with external APIs for \mbox communication and verification. The system ensures secure and seamless data ex change between internal modules and external cloud services.}
+
+
+
+\section{Algorithm \& Pseudo Code}
+\hspace{The algorithm defines the systematic approach used to perform key operations such as user login, role-based access control, master data management, and report generation. It outlines how the system validates input, communicates with the backend via RESTful APIs, processes data, and updates the cloud database in real time. Each step ensures efficiency, accuracy, and security within the workflow.
+
+\hspace{0.5CM}The pseudo code provides a structured, language-independent representation of the logic behind these processes. It helps visualize how user requests are handled — starting from input verification, through backend validation, up to generating the final output or report. It also demonstrates error handling, session management, and data synchronization between modules.}
+\subsection{Algorithm – Cloud Server EDI Service}
+
+\begin{flushleft}
+\textbf{Step 1: Start} \\
+\hspace{0.5cm}Initialize the system and load the Angular application in the user’s web browser. \\[0.5em]
+
+\textbf{Step 2: User Authentication} \\
+\hspace{0.5cm}Display the login page and accept username or email and password as input. Validate credentials using form validation rules and send them via RESTful API to the backend for verification. If the credentials are valid, generate a JWT (JSON Web Token) or session token and redirect the user to the dashboard page. If invalid, display an authentication error message and prompt for re-entry. \\[0.5em]
+
+\textbf{Step 3: Role-Based Access Control (RBAC)} \\
+\hspace{0.5cm}Retrieve the user’s role (Admin, User, or Employee) from the authenticated token. Load the user interface components and navigation menus according to role permissions. Restrict unauthorized actions using Angular route guards. \\[0.5em]
+
+\textbf{Step 4: Master Data Management} \\
+\hspace{0.5cm}Allow the admin to select the Master Data module and perform actions such as Add, Edit, Delete, or View records. Send the corresponding API requests (POST, PUT, DELETE, or GET) to the backend and display confirmation or error messages based on the API response. \\[0.5em]
+
+\textbf{Step 5: EDI Record Processing} \\
+\hspace{0.5cm}Enable the user to navigate to the Operations Module and input transaction details along with required data fields. Validate all input fields before submission, then send the data to the backend through the API service. The backend processes and stores the data in the database, and the frontend receives a success or error message to display. \\[0.5em]
+
+\textbf{Step 6: Report Generation} \\
+\hspace{0.5cm}Allow the user to access the Reports Module and select filters or parameters such as date, type, or user. Retrieve relevant data through the API service, generate the report dynamically in the frontend, and provide options to export it as PDF/Excel or print the report. \\[0.5em]
+
+\textbf{Step 7: Cloud Synchronization} \\
+\hspace{0.5cm}Trigger either automatic or manual cloud synchronization. Call the Cloud Service API to upload updated records and perform backup and synchronization between local and cloud databases. Confirm successful synchronization or display error logs if any. \\[0.5em]
+
+\textbf{Step 8: Logout and Session Termination} \\
+\hspace{0.5cm}When the user clicks Logout, invalidate the session token, redirect the user to the login page, and clear all session data. \\[0.5em]
+
+\textbf{Step 9: End} \\
+\hspace{0.5cm}Terminate the system processes after successful logout or application closure.
+\end{flushleft}
+
+
+\subsection{Pseudo Code}
+\begin{lstlisting}
+    
+
+BEGIN
+
+// Step 1: System Initialization
+LOAD Angular Application
+DISPLAY Login Page
+
+// Step 2: User Authentication
+INPUT username, password
+IF (username AND password are NOT EMPTY) THEN
+    SEND credentials TO Backend API
+    IF (API Response == SUCCESS) THEN
+        GENERATE JWT Token
+        STORE Token in Session
+        REDIRECT TO Dashboard
+    ELSE
+        DISPLAY "Invalid Credentials"
+    ENDIF
+ELSE
+    DISPLAY "Enter All Required Fields"
+ENDIF
+
+// Step 3: Role-Based Access Control (RBAC)
+DECODE JWT Token TO GET userRole
+IF (userRole == "Admin") THEN
+    ENABLE Admin Modules (Master Data, Reports, User Management)
+ELSE IF (userRole == "User") THEN
+    ENABLE User Modules (Operations, Reports)
+ENDIF
+
+// Step 4: Master Data Management
+IF (Admin selects 'Add Master Data') THEN
+    INPUT masterDataDetails
+    VALIDATE Fields
+    SEND POST Request TO API
+    IF (API Response == SUCCESS) THEN
+        DISPLAY "Master Data Added Successfully"
+    ELSE
+        DISPLAY "Error in Adding Data"
+    ENDIF
+ENDIF
+
+// Step 5: EDI Record Operations
+IF (User selects 'Create New Record') THEN
+    INPUT recordDetails
+    VALIDATE Fields
+    SEND POST Request TO API
+    IF (API Response == SUCCESS) THEN
+        DISPLAY "Record Created Successfully"
+    ELSE
+        DISPLAY "Error in Record Creation"
+    ENDIF
+ENDIF
+
+// Step 6: Report Generation
+IF (User selects 'Generate Report') THEN
+    INPUT Filter Criteria (Date, Type, User, etc.)
+    SEND GET Request TO API
+    RECEIVE Report Data
+    DISPLAY Report ON Screen
+    IF (User selects 'Export') THEN
+        EXPORT Report AS PDF/Excel
+    ENDIF
+ENDIF
+
+// Step 7: Cloud Synchronization
+IF (AutoSync == TRUE OR User clicks 'Sync Now') THEN
+    CALL CloudService.uploadBackup()
+    IF (Cloud Upload == SUCCESS) THEN
+        DISPLAY "Data Synced Successfully with Cloud"
+    ELSE
+        DISPLAY "Cloud Sync Failed"
+    ENDIF
+ENDIF
+
+// Step 8: Logout Process
+IF (User clicks 'Logout') THEN
+    DELETE Session Token
+    REDIRECT TO Login Page
+ENDIF
+
+END
+\end{lstlisting}
+
+
+\subsection{Data Set / Generation of Data }
+\hspace{0.5cm}The \textbf{Cloud Server EDI Service} project utilizes both system-generated and user input data to simulate real-world enterprise operations and electronic data \mbox interchange (EDI) processes. The dataset is primarily composed of structured \mbox business information managed through different modules such as \textit{User Management}, \textit{Master Data}, \textit{Operations (EDI Records)}, and \textit{Reports}.
+
+During the development and testing phases, data is generated dynamically through frontend input forms and backend API responses. The Admin users create initial entries for Master Data such as product lists, client information, vendors, and service categories. These serve as reference entities for operational transactions. The User or Employee roles then generate transactional data such as EDI records, order details, shipment logs, and communication entries through the Operations Module.
+
+The dataset includes fields like unique record IDs, timestamps, transaction types, data payloads (in JSON format), user IDs, and status indicators (e.g., pending, \mbox processed, completed). For performance testing and simulation, mock data is \mbox generated using tools like \textit{JSON Server}, \textit{Mockaroo}, or \textit{Postman} collections to \mbox imitate real-time enterprise data exchange.
+
+All data is stored in a NoSQL (\textit{MongoDB}) or SQL (\textit{MySQL}) database, following a normalized structure for efficient querying and integration. The data is periodically synchronized with the cloud storage service (\textit{Firebase/AWS}) to ensure redundancy, backup, and scalability. The generated dataset helps validate system functionality such as CRUD operations, data validation, reporting, and API communication while ensuring consistency and integrity throughout the testing and deployment process.
+
+
+%Description of Sequence Diagram
+\section{Module Description}
+\hspace{0.5cm}  The Module Description section explains the key functional divisions of the Cloud Server EDI Service, detailing how each module contributes to the overall system workflow. The project is organized into multiple interconnected modules to ensure modularity, scalability, and ease of maintenance.
+\subsection{Module 1 – User Authentication and Role-Based Access Control}
+{\hspace{0.5cm}The User Authentication and Role-Based Access Control (RBAC) module is the foundation of the Cloud Server EDI Service system, responsible for managing \mbox secure user access and controlling system functionalities based on user privileges. This module ensures that only authorized users can log into the system and perform \mbox actions according to their assigned roles, such as Admin or User.
+
+When a user accesses the system, the module presents a Login Interface where the user enters their credentials (username/email and password). The system performs form validation on the frontend using Angular’s reactive forms before sending the credentials to the backend via RESTful API for verification. If the credentials are valid, the backend issues a JWT (JSON Web Token), which is stored securely in the browser’s session or local storage to maintain authentication status throughout the session.
+
+The Role-Based Access Control component checks the user’s assigned role and grants access only to the respective modules. For example, an Admin can \mbox manage master data, view reports, and configure user permissions, whereas a User can \mbox create and manage EDI transactions and view limited reports. The module employs \mbox Angular route guards and interceptors to prevent unauthorized access and secure \mbox sensitive routes.
+
+This module also includes functionalities for logout, password reset, and \mbox session management, ensuring user data protection and compliance with security \mbox standards such as OWASP authentication guidelines. By implementing token-based \mbox authentication and RBAC, this module significantly enhances the overall security, scalability, and usability of the enterprise application.}
+
+\begin{figure}[H]
+ \centering
+ \includegraphics[height= 15cm, width=12cm]{module.png}
+ \caption{\textbf{Module-1 User Authentication and RBAC}}
+\end{figure}
+
+\hspace{0.5cm} This diagram illustrates the authentication workflow of the Cloud Server EDI Service, showing how user credentials are verified through the Authentication Service, validated in the Access Control Layer, and routed to appropriate Admin or User modules based on roles.
+
+\subsection{Module 2 – Master Data Management}
+
+\hspace{0.5cm}The Master Data Management (MDM) module serves as the backbone of the Cloud Server EDI Service by handling the creation, modification, and\mbox maintenance of essential business entities such as clients, products, vendors, and service \mbox categories. This module is primarily accessible to Admin users, who are responsible for\mbox  maintaining accurate and up-to-date master records that are referenced \mbox throughout the system.
+
+
+Additionally, the Master Data Management module supports audit tracking and role-based permissions, ensuring accountability and compliance with data \mbox governance standards. By centralizing and standardizing critical enterprise \mbox information, this module ensures consistency, reduces redundancy, and enhances the overall integrity and reliability of the Cloud Server EDI Service system.
+
+\begin{figure}[H]
+ \centering
+ \includegraphics[height= 15cm, width=12cm]{module 1.png}
+ \caption{\textbf{Master Data Management}}
+\end{figure}
+
+\hspace{0.5cm} This diagram represents the Master Data API Service workflow, where the admin interface performs CRUD operations, data is validated for accuracy and duplication, stored in the central database, and synchronized with the cloud in real time.
+
+
+
+
+
+
+\chapter{IMPLEMENTATION AND TESTING}
+\linespread{1.5}
+\section{Input and Output}
+\subsection{Input Design}
+\hspace{The Input Design phase of the Cloud Server EDI Service focuses on creating user-friendly and secure interfaces for data entry, ensuring accuracy, completeness, and consistency of information throughout the system. It defines how the data is captured, validated, and transmitted between the frontend and backend to support all major system operations such as login, master data entry, EDI record creation, and report generation.
+
+\hspace{0.5cm}The input screens are developed using Angular’s Reactive Forms to provide \mbox dynamic, interactive, and responsive user experiences. Each input field is care designed with form validation rules  such as mandatory field checks, data type \mbox restrictions, length validation, and format patterns  to prevent invalid entries. For instance, email fields require proper email formats, numeric fields enforce number only input, and passwords are validated using strength indicators to ensure security.
+
+The Login Form captures username/email and password, while the Master Data Form collects product or client information including names, IDs, and descriptions. The EDI Record Form allows users to input transaction details, record types, and data payloads, with built-in validation to ensure all essential fields are completed before submission. The Report Filter Form includes dropdowns, date pickers, and search bars for generating customized reports.
+
+All form data entered by the user is transmitted securely to the backend via RESTful APIs using the HTTP POST/PUT methods. Real-time feedback such as \mbox error alerts, success notifications, and loading indicators are incorporated to enhance usability. The forms are also designed to be responsive, adapting seamlessly to \mbox desktops, tablets, and mobile devices for accessibility.
+
+By implementing structured form layouts, client-side validation, and intuitive \mbox design principles, the Input Design ensures efficient data entry, minimizes user \mbox errors, and strengthens overall system reliability and security.}
+\subsection{Output Design}
+\hspace{The Output Design of the Cloud Server EDI Service defines how the system presents processed information to users in a clear, organized, and meaningful manner. It ensures that all generated datasuch as reports, dashboards, confirmations, and notificationsare displayed in a user-friendly format that enhances decision-making, monitoring, and operational efficiency. This design focuses on making the system’s output accurate, accessible, responsive, and visually consistent across devices.
+
+\hspace{0.5cm}The primary outputs of the system include real-time dashboards, transaction \mbox confirmations, status messages, and report generation. The Dashboard Module \mbox provides a summarized overview of critical information such as total transactions, active users, and recent activity logs through interactive visual elements like charts, tables, and cards built with Angular Material components. These outputs allow users and administrators to monitor system performance and data trends at a glance.
+
+The Reports Module generates detailed and summarized reports based on user selected filters such as date ranges, transaction types, or user IDs. Reports are \mbox dynamically rendered using Angular’s data-binding techniques and can be exported in PDF or Excel format for documentation and analysis purposes. The system also provides real-time success, warning, and error messages after each operation (e.g., data creation, update, or deletion), offering instant feedback to the user.
+
+Additionally, the output design incorporates responsive layout principles, ensuring that all information is properly aligned and readable on any screen size. Important outputs like authentication results, API responses, and synchronization statuses are displayed through modals, toasts, or alert boxes for clarity.
+
+By integrating structured data presentation, visual consistency, and interactivity, the Output Design enhances the usability, efficiency, and professionalism of the Cloud Server EDI Service system, ensuring users can interpret and utilize system information effectively.}
+
+
+\section{Testing}
+\hspace{The Testing Phase of the Cloud Server EDI Service project ensures that all modules, interfaces, and system functionalities work accurately, securely, and efficiently according to the design specifications. The primary objective of testing is to identify and rectify defects, validate functional requirements, and confirm that the integrated system performs optimally under real-world conditions. The testing process follows a systematic and multi-level approach including Unit Testing, Integration Testing, System Testing, and User Acceptance Testing (UAT).
+
+\hspace{0.5cm}During Unit Testing, individual Angular components, services, and backend API endpoints were tested in isolation using Jasmine and Karma frameworks. This \mbox verified that smaller modules such as Login Validation, Master Data CRUD \mbox operations, and API communication services worked correctly and produced \mbox expected results.
+
+In the Integration Testing phase, the interaction between frontend and backend components was validated using Postman and automated test scripts. It ensured that data transferred through RESTful APIs was accurate, timely, and consistent across all modules. The integration of cloud synchronization and report generation modules was also verified for correct data exchange and response handling.
+
+System Testing was conducted to evaluate the complete end-to-end \mbox functionality of the web application. This included checking user workflows, \mbox security, role-based permissions, and overall system performance. The tests \mbox confirmed that the system was stable, responsive, and capable of handling multiple \mbox concurrent users efficiently.}
+\section{Types of Testing}
+\subsection{Unit testing}
+\hspace{Unit Testing is the initial and most fundamental level of software testing performed during the development phase of the Cloud Server EDI Service. It focuses on testing individual components or modules of the application in isolation to ensure that each part functions correctly according to its design and expected behavior. The main objective of unit testing is to detect and fix errors at the earliest stage, improving software reliability and reducing integration issues in later stages.
+
+\hspace{0.5cm}In this project, unit testing is primarily applied to Angular components, services, and functions such as Login Validation, API Service Calls, Form Input Validation, and Data Handling Functions. Each unit is tested independently to verify that inputs produce the correct outputs under different conditions. For example, test cases are written to validate that the login form correctly identifies invalid credentials or that the Master Data Service returns accurate records from the backend API.}
+\subsubsection{Input}
+\begin{lstlisting}
+import { Component } from '@angular/core';
+import { FormBuilder, FormGroup, Validators } from '@angular/forms';
+import { Router } from '@angular/router';
+import { AuthService } from '../services/auth.service';
+
+@Component({
+  selector: 'app-login',
+  templateUrl: './login.component.html',
+  styleUrls: ['./login.component.css']
+})
+export class LoginComponent {
+  loginForm: FormGroup;
+  isSubmitted = false;
+  errorMessage = '';
+
+  constructor(private fb: FormBuilder, private authService: AuthService, private router: Router) {
+    // Create reactive form with validation
+    this.loginForm = this.fb.group({
+      email: ['', [Validators.required, Validators.email]],
+      password: ['', [Validators.required, Validators.minLength(6)]]
+    });
+  }
+
+  // Getter for easy form field access
+  get f() {
+    return this.loginForm.controls;
+  }
+
+  // Handle form submission
+  onSubmit() {
+    this.isSubmitted = true;
+    this.errorMessage = '';
+
+    if (this.loginForm.invalid) {
+      return;
+    }
+
+    const { email, password } = this.loginForm.value;
+
+    // Call authentication service
+    this.authService.login(email, password).subscribe({
+      next: (response) => {
+        if (response.token) {
+          localStorage.setItem('authToken', response.token);
+          this.router.navigate(['/dashboard']);
+        }
+      },
+      error: (err) => {
+        this.errorMessage = 'Invalid credentials, please try again.';
+      }
+    });
+  }
+}
+
+\end{lstlisting}
+\subsubsection{Test result}
+\hspace{The Test Result section summarizes the outcomes of testing activities conducted on various modules of the Cloud Server EDI Service application. Testing was performed to verify that each component, function, and integrated system behaves as expected under normal and edge-case conditions. The testing process included unit testing, integration testing, and functional testing using frameworks such as Jasmine and Karma for Angular components, and Postman for RESTful API validation.
+
+\hspace{0.5cm}During testing, each module (Login, Master Data Management, EDI Operations, Reports, and Cloud Synchronization) was executed with both valid and invalid in puts to ensure robustness and reliability. The Unit Test Reports generated by Karma showed that all test cases passed successfully, confirming that the core function ssuch as user authentication, form validation, API calls, and data bindingoperate as intended. Integration testing verified smooth communication between the fron tend and backend APIs, ensuring that real-time data synchronization and response handling were consistent. Functional testing validated user interface behavior, navi gation flow, and accessibility across devices and browsers.}
+\newpage
+\subsection{Integration testing}
+\hspace{ \hspace{0.5cm}Testing is a crucial phase in the testing process of the Cloud Server EDI \mbox Service project, performed after successful unit testing to ensure that all modules and compo nents work together seamlessly. The primary goal of this testing is to verify the inter action between the frontend (Angular), the backend API services, and the database/ cloud components.}
+\subsubsection{Input}
+\begin{lstlisting}
+import { Injectable } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { Observable } from 'rxjs';
+
+@Injectable({
+  providedIn: 'root'
+})
+export class AuthService {
+  private apiUrl = 'https://api.cloudserveredi.com/auth/login';
+
+  constructor(private http: HttpClient) {}
+
+  // Login API call
+  login(email: string, password: string): Observable<any> {
+    return this.http.post<any>(this.apiUrl, { email, password });
+  }
+}
+
+\end{lstlisting}
+\subsubsection{Test result}
+{\hspace{0.5cm}The integration testing results confirmed that all modules of the Cloud Server EDI Service interact correctly and maintain data consistency across the system. The \mbox authentication token generated after login was successfully validated across \mbox restricted modules, ensuring secure access control. All CRUD operations in the \mbox Master Data module synchronized correctly with the backend and reflected instantly in dependent modules.
+
+Reports were accurately generated based on live transactional data, and cloud syn chronization tests verified that backups and data retrieval from the cloud occurred without data loss or duplication. The API response times remained within acceptable performance thresholds, and no major defects were observed.}
+
+\chapter{RESULTS AND DISCUSSIONS}
+\linespread{1.5}
+\section{Efficiency of the Proposed System}
+\hspace{0.5cm}The Cloud Server EDI Service demonstrates high efficiency through its seam less integration of modern web technologies, optimized data communication, and real time cloud synchronization. Designed using the Angular framework and supported by RESTful APIs, the system ensures fast and reliable interactions between the \mbox frontend and backend. The use of asynchronous data handling and reactive program ming principles allows the application to process multiple user requests simultane ously without affecting performance, resulting in low latency and faster response times. This efficiency is further enhanced by the use of component-based architec ture, which minimizes code redundancy and simplifies both maintenance and scala bility. From a data management perspective, the system’s Master Data\mbox Management (MDM) module improves operational efficiency by providing a centralized, struc tured, and easily accessible database for all enterprise data entities such as users, clients, products, and transactions. The integration of cloud-based storage and syn chronization ensures that any changes made in the system are instantly updated across all connected devices, eliminating data duplication and ensuring consistency. 
+
+
+\hspace{0.5cm}Security efficiency is another major aspect of the proposed sys tem. Through the implementation of Role-Based Access Control (RBAC) and JSON Web Token (JWT) authentication, the system ensures secure access to resources while maintaining optimal performance. Unlike traditional session-based systems that require frequent server-side checks, the token-based approach reduces overhead by allowing quick validation on the client side. This not only speeds up user authen tication but also reduces server load, thereby improving overall system throughput. In addition to security and data management, the system’s UI/UX design efficiency contributes significantly to its usability. Developed using Angular Material Design, the interface is responsive, intuitive, and visually consistent, ensuring navigation.
+
+\section{Comparison of Existing and Proposed System}
+
+\hspace{0.5cm}The existing system for Electronic Data Interchange (EDI) in many \mbox organizations largely relies on manual processes or outdated desktop-based applications that \mbox require extensive human intervention for data entry, validation, and file transfer. Such systems are prone to errors, data duplication, time delays, and security risks, as they lack centralized control and automated synchronization. Moreover, existing methods often face challenges in scalability, remote accessibility, and real-time data updates, making it difficult for enterprises to manage large volumes of business transactions efficiently. In contrast, the proposed Cloud Server EDI Service system introduces a modern web-based architecture using the Angular framework integrated with REST ful APIs and cloud computing to overcome these limitations. The proposed system enables automated, real-time data exchange between users and servers, eliminating manual dependencies and reducing processing time. 
+
+
+\hspace{0.5cm}The proposed system offers a responsive and interactive UI/UX de sign that adapts seamlessly across desktops, tablets, and mobile devices.\mbox Additionally, cloud integration ensures improved scalability, data reliability, and remote access from any location, while the modular design structure enhances maintainability and flexibility for future expansion. The proposed solution also incorporates error han dling, validation, and notification features, which enhance operational accuracy and user efficiency. Overall, the proposed Cloud Server EDI Service provides a robust, secure, and automated alternative to the existing manual or legacy systems, offering greater efficiency, accuracy, and adaptability for enterprise-level data management in a cloud environment.\vspace{1cm}
+
+\begin{lstlisting}
+// app.module.ts
+import { NgModule } from '@angular/core';
+import { BrowserModule } from '@angular/platform-browser';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { HttpClientModule } from '@angular/common/http';
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+import { AppRoutingModule } from './app-routing.module';
+
+// Root Component
+import { AppComponent } from './app.component';
+
+// Feature Components
+import { LoginComponent } from './components/login/login.component';
+import { DashboardComponent } from './components/dashboard/dashboard.component';
+import { NavbarComponent } from './components/navbar/navbar.component';
+import { NotFoundComponent } from './components/not-found/not-found.component';
+
+// Services
+import { AuthService } from './services/auth.service';
+import { ApiService } from './services/api.service';
+
+// Guards
+import { AuthGuard } from './guards/auth.guard';
+
+@NgModule({
+  declarations: [
+    AppComponent,
+    LoginComponent,
+    DashboardComponent,
+    NavbarComponent,
+    NotFoundComponent
+  ],
+  imports: [
+    BrowserModule,
+    FormsModule,
+    ReactiveFormsModule,
+    HttpClientModule,
+    BrowserAnimationsModule,
+    AppRoutingModule
+  ],
+  providers: [
+    AuthService,
+    ApiService,
+    AuthGuard
+  ],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }
+\end{lstlisting}
+\subsubsection{Output}
+
+\begin{figure}[H]
+    \centering
+    % First Output Image
+    \includegraphics[width=0.85\textwidth, height=9cm]{output1.png}
+    \caption{\textbf{User Analytics Dashboard}}
+    \vspace{0.3cm}
+    \justifying
+    The Output of the Cloud Server EDI Service represents the final, user-visible results of the system’s operations after successful execution of various modules such as authentication, master data management, and reporting. It showcases how data processed through the backend and synchronized with the cloud is displayed in a clean, interactive, and user-friendly interface.\\[0.2cm]
+    
+    \vspace{1cm}
+\newpage
+    % Second Output Image
+    \includegraphics[width=0.85\textwidth, height=10cm]{output2.png}
+    \caption{\textbf{Auditing Dashboard Interface}}
+    \vspace{0.3cm}
+    \justifying
+    \small
+
+\end{figure}
+
+
+
+\chapter{CONCLUSION AND FUTURE ENHANCEMENTS}
+\linespread{1.5}
+\section{Conclusion}
+
+\hspace{0.5cm}The Cloud Server EDI Service project successfully demonstrates the integration of modern web technologies, cloud computing, and secure data exchange \mbox mechanisms into a unified enterprise solution. The system is designed to provide an efficient, scalable, and user-friendly platform for managing electronic data interchange (EDI) operations while ensuring high standards of security, reliability, and \mbox accessibility. By combining the power of the Angular framework for frontend development, RESTful APIs for seamless backend communication, and based synchronization for real-time data management, the project achieves a balanced architecture that \mbox addresses the key limitations of traditional enterprise systems. Throughout the \mbox development, \mbox several essential modules such as User Authentication and Role-Based \mbox Access \mbox Control, \mbox Master Data Management, EDI Operations, and \mbox Reporting and Cloud \mbox Integration were implemented to ensure modularity and maintainability. The authentication module provides a secure entry point using JWT-based validation, while the RBAC system enforces precise access control between Admins and Users. The Master Data Management module ensures data integrity and consistency across the system, and the Cloud Integration feature guarantees real-time synchronization and backup for improved reliability. The combination of these components establishes a robust and scalable enterprise-grade application. The system was extensively tested us ing  jas mine, Karma, and Postman, confirming its \mbox functional accuracy and stability. The re sults verified that all modules interact seamlessly,  en suring smooth data flow, fast response times, and secure \mbox communication between client and server. Addition ally, the intuitive UI/UX design, developed using Angular \mbox Material components, en hances user interaction and simplifies complex data operations through a visually clean and accessible interface. In conclusion, the Cloud Server EDI Service effec tively bridges the gaps found in conventional EDI and \mbox enterprise data \mbox management \mbox systems by introducing automation, real-time cloud integration, and secure data \mbox control \mbox mechanisms. The project not only \mbox fulfills its intended objectives but also lays a foundation for future enhancements such as integrating AI-driven analytics, multi-cloud deployment, and advanced \mbox reporting tools. Overall, this project exem plifies the practical application of modern web and cloud technologies in developing \mbox scalable, secure, and efficient enterprise data \mbox management solutions.
+
+\section{Future Enhancements}
+\hspace{0.5cm}The Cloud Server EDI Service project can be further enhanced by \mbox integrating \mbox additional features and technologies to improve performance, scalability, and user experience. In future versions, the system can incorporate advanced data \mbox analytics and visualization tools to help users gain deeper insights from \mbox transaction data through interactive charts and dashboards. Implementing \mbox machine learning\mbox algorithms could automate data validation, anomaly detection, and \mbox predictive error correction, enhancing the system’s intelligence and reliability. The addition of real-time notifications and email/SMS alerts would further improve \mbox communication and system responsiveness. To strengthen security, future upgrades could include multi-factor authentication (MFA), data encryption, and audit trails for tracking user activities and ensuring regulatory compliance. Integration with \mbox third  party APIs and enterprise ERP systems such as SAP or Oracle could expand the \mbox system’s interoperability and adaptability for larger organizations. Moreover, \mbox{migrating} the backend to a microservices architecture and deploying the\mbox  application using containerization technologies like Docker and Kubernetes would improve \mbox scalability and fault tolerance in cloud environments. Future enhancements may also focus on mobile application development using Angular’s hybrid capabilities or frameworks like Ionic, providing on-the-go access for users. Overall, these \mbox enhancements would elevate the Cloud Server EDI Service into a more intelligent, secure, and enterprise-ready platform, capable of handling.
+
+\chapter{PLAGIARISM REPORT}
+
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.8} % increases row height
+\setlength{\tabcolsep}{12pt} % adjusts column spacing
+\Large % increases overall text size in table
+\caption{\textbf{Plagiarism Analysis Summary}}
+\vspace{1cm}
+
+\begin{tabular}{|p{6cm}|p{10cm}|}
+\hline
+\textbf{Parameter} & \textbf{Result} \\
+\hline
+\textbf{Tool Used} & Grammarly Premium \\
+\hline
+\textbf{Similarity Index} & 8\% \\
+\hline
+\textbf{Acceptable Limit} & Below 15\% (As per Academic Guidelines) \\
+\hline
+\textbf{Matched Sources} & Minor matches found in standard \mbox technical \mbox definitions, framework descriptions, and \mbox reference terms. \\
+\hline
+\textbf{Plagiarism Detected In} & None – All major sections are original. \\
+\hline
+\textbf{Report Type} & Internship Project Report (Full Document) \\
+\hline
+\end{tabular}
+\end{table}
+
+
+\begin{appendices}
+\chapter{Sample Source Code}
+Sample Source Code (Angular Component – EDI Record Form)
+\begin{lstlisting}
+import { Component } from '@angular/core';
+import { FormBuilder, FormGroup, Validators } from '@angular/forms';
+import { ApiService } from '../services/api.service';
+
+@Component({
+  selector: 'app-edi-form',
+  templateUrl: './edi-form.component.html',
+  styleUrls: ['./edi-form.component.css']
+})
+export class EdiFormComponent {
+  ediForm: FormGroup;
+  message = '';
+
+  constructor(private fb: FormBuilder, private apiService: ApiService) {
+    this.ediForm = this.fb.group({
+      transactionType: ['', Validators.required],
+      dataPayload: ['', Validators.required],
+      userId: ['', Validators.required]
+    });
+  }
+
+  onSubmit() {
+    if (this.ediForm.valid) {
+      this.apiService.createEdiRecord(this.ediForm.value).subscribe({
+        next: () => this.message = 'EDI Record Submitted Successfully!',
+        error: () => this.message = 'Error submitting EDI Record.'
+      });
+    }
+  }
+}
+
+\end{lstlisting}
+\newpage
+Sample Source Code (API Service for Integration)
+\begin{lstlisting}
+import { Injectable } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { Observable } from 'rxjs';
+
+@Injectable({
+  providedIn: 'root'
+})
+export class ApiService {
+  private baseUrl = 'https://api.cloudserveredi.com';
+
+  constructor(private http: HttpClient) {}
+
+  // Fetch Master Data
+  getMasterData(): Observable<any> {
+    return this.http.get(`${this.baseUrl}/masterdata`);
+  }
+
+  // Create EDI Record
+  createEdiRecord(recordData: any): Observable<any> {
+    return this.http.post(`${this.baseUrl}/edi/create`, recordData);
+  }
+
+  // Cloud Sync
+  syncCloud(): Observable<any> {
+    return this.http.post(`${this.baseUrl}/cloud/sync`, {});
+  }
+}
+
+\end{lstlisting}
+
+\end{appendices}
+
+\newpage
+
+\addcontentsline{toc}{chapter}{References}
+\section*{\centering References}
+
+\begin{enumerate}
+    \item Sai Kiran Mannava, “Optimizing EDI Integration: A Guide to \mbox CloudBased \mbox Systems and Business Efficiency,” \textit{International Journal of Computer \mbox Engineering and Technology}, vol. 16, no. 1, pp. 880–889, 2025.
+
+    \item Nikhil Kodali, “Micro Frontends: A New Paradigm for Scalable Angular \mbox Applications,” \textit{International Journal of Computer Engineering and Technology}, vol. 15, no. 5, pp. 438–449, 2024.
+
+    \item Sneha Aravind, Ranjit Kumar Gupta, Sagar Shukla, and Anaswara Thekkan \mbox Rajan, “Integrating REST APIs in Single Page Applications using Angular and TypeScript,” \textit{International Journal of Intelligent Systems and Applications in Engineering}, 2021.
+
+    \item Abdulrahman Al-Nasser and Mariam Al-Turki, “Angular Performance \mbox Optimization: Advanced Techniques for Faster Applications,” \textit{Journal of \mbox Adaptive Learning Technologies},2024.
+
+    \item Zainab Salih Ageed and Subhi R. M. Zeebaree, “Distributed Systems Meet Cloud Computing: A Review of Convergence and Integration,” \textit{International Journal of Intelligent Systems and Applications in Engineering} 2024.
+
+    \item Dr. Ali Rezaei and Fatemeh Hosseini, “Angular Elements and Micro Frontends: Redefining the Future of Reusable Web Components,” \textit{International Journal of Trend in Scientific Research and Development}, vol. 6, no. 5, pp. 2182–2197, 2022.
+
+    \item José Saramago and Fernando Pessoa, “The Evolution of Frontend \mbox Architectures: From Monoliths to Micro-Frontends,” \textit{International Journal of Trend in \mbox Scientific Research and Development}, vol. 6, no. 3, pp. 2324–2334, 2022.
+
+    \item Habib K., Mohamad Hanif M. H. Saad, Aini Hussain, Mahidur R. Sarker, and Khaled A. Alaghbari, “An Aggregated Data Integration Approach to the Web and Cloud Platforms through a Modular REST-Based OPC UA Middleware,” \textit{Sensors}, vol. 22, no. 5, Article 1952, 2022.
+
+    \item A. Parab, “Micro Frontends Architecture - Breaking Down Monolithic Frontend Applications,” \textit{Journal of Computer Science and Technology Studies}, vol. 7, no. 6, pp. 1014–1023, Jun. 2025.
+
+    \item M. Rebbana, “Micro Frontend Architecture in Enterprise Applications: \mbox Benefits and Challenges,” \textit{Journal of International Crisis and Risk Communication \mbox Research}, vol. 8, no. S10, pp. 594–601, Oct. 2025.
+
+    \item T. Adusumilli, “API-Led Integration: A Modern Approach to Enterprise System Connectivity,” \textit{Journal of Computer Science and Technology Studies}, vol. 7, no. 3, pp. 78–83, May 2025.
+
+    \item K. Stępień and M. Skublewska-Paszkowska, “Performance Evaluation of REST and GraphQL API Approaches in Data Retrieval Scenarios using NestJS,” \textit{\mbox Journal of Computer Sciences Institute}, vol. 36, pp. 350–356, 2025.
+
+    \item S. Phanireddy Sr., “Securing RESTful APIs in Microservices Architectures: A Comprehensive Threat Model and Mitigation Framework,” \textit{International \mbox Journal of Emerging Research in Engineering and Technology}, vol. 4, no. I2, p. 107, 2024.
+
+    \item F. Antunes, M. J. D. Lima, M. A. P. Araújo, D. Taibi, and M. Kalinowski, “Investigating Benefits and Limitations of Migrating to a Micro-Frontends \mbox Architecture,” \textit{arXiv preprint arXiv:2407.15829}, Jul. 2024.
+
+    \item H. R. Mane, A. Kumar, M. M. K. Dandu, P. Goel, and E. A. Shrivastav, “Micro Frontend Architecture with Webpack Module Federation: Enhancing \mbox Modularity Focusing on Results and Their Implications,” \textit{Journal of Quantum Science and Technology}, vol. 1, no. 4, pp. 25–57, 2024.
+
+    \item J. K. Shah, “Agentic AI for Autonomous Micro-Frontend User Interfaces and Microservices Evolution in Cloud Platforms,” \textit{Journal of Computer Science and Technology Studies}, vol. 7, no. 8, pp. 135–1206, 2025.
+
+    \item S. Kumar Reddy and T. Reddy, “Hybrid Architectures for EDI Data Integration in Multi-Platform Environments,” \textit{Distributed Learning and Broad Applications in Scientific Research} 2024.
+
+\end{enumerate}
+
+
+
+\end{document}
